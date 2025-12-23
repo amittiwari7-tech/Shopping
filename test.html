@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scroll Masking Effect</title>
+    <style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.page {
+  height: 100vh;          /* EACH PAGE FULL SCREEN */
+}
+
+/* page where effect happens */
+.image-section {
+  position: relative;
+}
+
+/* rectangular window */
+.window {
+  position: sticky;
+  top: 50%;
+  transform: translateY(-50%);
+  margin-left: auto;      /* push to right */
+  margin-right: 80px;
+  width: 320px;
+  height: 420px;
+  overflow: hidden;       /* IMPORTANT */
+  border: 2px solid #000;
+}
+
+/* image inside window */
+.image {
+  height: 150%;           /* NOT FULL HEIGHT */
+  background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
+  background-size: cover;
+  background-position: center top;
+}
+
+
+    </style>
+</head>
+<body>
+  <section class="page"></section>
+
+  <section class="page image-section">
+    <div class="window">
+      <div class="image"></div>
+    </div>
+  </section>
+
+  <section class="page"></section>
+</body>
+
+<script>
+ 
+const img = document.querySelector(".image");
+const section = document.querySelector(".image-section");
+
+window.addEventListener("scroll", () => {
+  const rect = section.getBoundingClientRect();
+  const progress = 1 - rect.top / window.innerHeight;
+
+  img.style.transform = `translateY(${-progress * 40}%)`;
+});
+
+
+</script>
+
+</script>
+
+</html>

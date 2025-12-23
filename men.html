@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+    <title>Mens Items</title>
+</head>
+
+<body>
+    <div class="menDetail">
+        <div class="nav">
+            <div class="logo">
+                <h3>E_Cart</h3>
+                <div class="navleft">
+                    <a href="">Everything</a>
+                    <a href="men.html">Men</a>
+                    <a href="woman.html">Woman</a>
+                    <a href="">Accessories</a>
+                </div>
+            </div>
+            <div class="navright">
+                <h6>About</h6>
+                <h6>Contact us</h6>
+                <h6>$0.00</h6>
+                <h6 id="menucart"><i class="fa-solid fa-basket-shopping" id="cart"></i> <span id="cartitem">0</span>
+                </h6>
+                <h6><i class="fa-solid fa-user"></i></h6>
+            </div>
+        </div>
+        <div class="mensItem">
+            <div class="menleft">
+                <div class="search">
+                    <input type="text" placeholder="Search product..." id="searchinput">
+                </div>
+
+                <div class="pricerange">
+                    <h5>Filter By Price</h5>
+                    <div class="slider-container">
+                        <div class="slider-track"></div>
+                        <input type="range" min="10" max="1000" value="10" id="slider-1" oninput="slideOne()">
+                        <input type="range" min="0" max="1000" value="1000" id="slider-2" step="10" oninput="slideOne()">
+                        
+                    </div>
+                    <div class="price-output">
+                        $<span id="range1">10</span> - $<span id="range2">1000</span>
+                    </div>
+                </div>
+
+                <div class="categories">
+                    <h5>Categories</h5>
+                    <div class="categoryList">
+                        <div class="list">
+                            <p>Accessories</p>
+                            <p>(5)</p>
+                        </div>
+                        <div class="list">
+                            <p>Men</p>
+                            <p>(14)</p>
+                        </div>
+                        <div class="list">
+                            <p>Woman</p>
+                            <p>(17)</p>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="bestproduct">
+                    <h1>Our best Sellers</h1>
+                    <div class="product">
+                        <div class="itemlist">
+                            <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie1-300x300.jpg"
+                                alt="">
+                            <p>$45.00</p>
+                        </div>
+                        <div class="itemlist">
+                          <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/tshirt2.jpg"
+                                alt="">
+                            <p>$65.00</p>
+                        </div>
+                        <div class="itemlist">
+                              <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-m-jeans4-600x600.jpg"
+                                alt="">
+                            <p>$85.00</p>
+                        </div>
+                        <div class="itemlist">
+                             <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/tshirt4-300x300.jpg"
+                                alt="">
+                            <p>$145.00</p>
+                        </div>
+                        <div class="itemlist">
+                             <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/sports-shoe1-600x600.jpg"
+                                alt="">
+                            <p>$60.00</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="menright">
+                <div class="mendata">
+                    <h1>Men</h1>
+                    <p>Nam nec tellus a odio tincidunt auctor a ornare odio. Sed non mauris vitae erat consequat auctor
+                        eu in elit.
+                        Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.
+                        Mauris in erat justo.
+                        Nullam ac urna eu felis dapibus condimentum sit amet a augue. Sed non neque elit sed ut.</p>
+                </div>
+                <div class="mensproduct">
+                    <div class="menitem">
+                        <div class="firstproduct">
+                            <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie1-300x300.jpg"
+                                alt="">
+                            <h1>Black Hoddie</h1>
+                            <p>Men</p>
+                            <p>$35.00</p>
+                        </div>
+
+                        <div class="firstproduct">
+                            <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-hoodie2.jpg"
+                                alt="">
+                            <h1>Blue Hoodie</h1>
+                            <p>Men</p>
+                            <p>$30.00</p>
+                        </div>
+
+                        <div class="firstproduct">
+                            <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/tshirt2.jpg"
+                                alt="">
+                            <h1>Blue T Shirt</h1>
+                            <p>Men</p>
+                            <p>$29.00</p>
+                        </div>
+                    </div>
+
+                    <div class="menitem">
+                        <div class="firstproduct">
+                            <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-m-jeans2-600x600.jpg"
+                                alt="">
+                            <h1>Dark Blue Denim Jeans</h1>
+                            <p>Men</p>
+                            <p>$20.00</p>
+                        </div>
+
+                        <div class="firstproduct">
+                            <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-m-jeans1-600x600.jpg"
+                                alt="">
+                            <h1>Dark Brown Jeans</h1>
+                            <p>Men</p>
+                            <p>$45.00</p>
+                        </div>
+
+                        <div class="firstproduct">
+                            <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/product-m-jeans4-600x600.jpg"
+                                alt="">
+                            <h1>Dark Grey Jeans</h1>
+                            <p>Men</p>
+                            <p>$50.00</p>
+                        </div>
+                    </div>
+
+                    <div class="menitem">
+                        <div class="firstproduct">
+                            <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/sports-shoe1-600x600.jpg"
+                                alt="">
+                            <h1>DNK Blue Shoes</h1>
+                            <p>Men</p>
+                            <p>$25.00</p>
+                        </div>
+
+                        <div class="firstproduct">
+                            <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2017/12/sports-shoe4.jpg"
+                                alt="">
+                            <h1>DNK Green Shoes</h1>
+                            <p>Men</p>
+                            <p>$40.00</p>
+                        </div>
+
+                        <div class="firstproduct">
+                            <img src="https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2021/03/tshirt4-300x300.jpg"
+                                alt="">
+                            <h1>DNK Green Tshirt</h1>
+                            <p>Men</p>
+                            <p>$30.00</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script>
+ 
+let sliderOne = document.getElementById("slider-1");
+let sliderTwo = document.getElementById("slider-2");
+let displayValOne = document.getElementById("range1");
+let displayValTwo = document.getElementById("range2");
+
+function slideOne() {
+    let val1 = parseInt(sliderOne.value);
+    let val2 = parseInt(sliderTwo.value);
+
+   
+    if (val1 >= val2) {
+       
+        sliderOne.value = val2;
+    }
+    
+  
+    displayValOne.textContent = sliderOne.value;
+    displayValTwo.textContent = sliderTwo.value;
+}
+</script>
+</html>

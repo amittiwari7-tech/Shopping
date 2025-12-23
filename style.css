@@ -1,0 +1,795 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.page1 {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow-y: hidden;
+}
+
+.nav {
+    height: 10vh;
+    display: flex;
+    background-color: #174058;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.nav .logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 40vw;
+    padding: 0 20px;
+}
+
+.logo h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: uppercase;
+    color: white;
+
+}
+
+.logo .navleft {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 50%;
+}
+
+.navleft a,
+.navright h6 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-transform: uppercase;
+    color: white;
+    font-size: 0.9vw;
+    font-weight: 200;
+    text-decoration: none;
+}
+
+#menucart {
+    position: relative;
+}
+
+#cartitem {
+
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: red;
+    right: 0;
+    top: -10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 9px;
+}
+
+.hero-image {
+    width: 100%;
+    height: 100vh;
+    background: url("Images/model.png");
+    background-size: 100% 100%;
+    background-position: right center;
+    background-attachment: fixed;
+
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.navright {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 20%;
+}
+
+.headerInfo {
+    width: 100%;
+    height: 100vh;
+    padding: 200px 300px;
+}
+
+.headerInfo h1 {
+    font-size: 3.5vw;
+    color: #fff;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-bottom: 2.5vh;
+}
+
+.headerInfo p {
+    font-size: 1.5vw;
+    color: #fff;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-bottom: 2.5vh;
+}
+
+.btn-group a {
+    padding: 15px 30px;
+    background-color: #fff;
+    text-decoration: none;
+    color: #000;
+    transition: all 0.5s ease;
+}
+
+.btn-group a:nth-child(2) {
+    padding: 15px 30px;
+    background: transparent;
+    border: 1px solid #fff;
+    text-decoration: none;
+    color: #fff;
+}
+
+.btn-group a:nth-child(1):hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.page2 {
+    width: 100%;
+    height: 100vh;
+    margin-top: 10vh;
+}
+
+.swiper {
+    width: 40%;
+    height: 100px;
+    margin: auto;
+}
+
+.swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.swiper-slide img {
+    width: 120px;
+}
+
+.poster {
+    width: 65%;
+    height: 50vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 40px;
+    margin: 10vh auto;
+}
+
+.posterImage {
+    width: 30%;
+    height: inherit;
+    position: relative;
+
+}
+
+.posterImage img {
+    width: 100%;
+    height: 100%;
+
+}
+
+.imageoverlay {
+    width: 200px;
+    height: 200px;
+    background-color: rgba(0, 0, 0, 0.3);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+
+
+}
+
+.productinfo {
+    padding-left: 2vw;
+    height: 250px;
+
+}
+
+.productinfo h2 {
+    color: #fff;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 1.5vw;
+    margin-bottom: 2vh;
+}
+
+.productinfo p {
+    color: #fff;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 0.9vw;
+    margin-bottom: 5vh;
+}
+
+.productinfo a {
+    padding: 15px 25px;
+    text-decoration: none;
+    color: #000;
+    background-color: #fff;
+    transition: all 0.5s ease-in;
+
+}
+
+.productinfo a:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.page3 {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f5f7f9;
+    padding: 8vh 10vw;
+
+}
+
+.page3 h1 {
+    text-align: center;
+    margin-bottom: 2vh;
+
+}
+
+.page3header {
+
+    margin-bottom: 8vh;
+}
+
+.page3 span {
+    width: 100px;
+    height: 2px;
+    display: inline-block;
+    background-color: blue;
+    margin-left: 46%;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.image .men {
+    opacity: 0.5;
+}
+
+.colorbox {
+    display: flex;
+    gap: 10px;
+}
+
+.color {
+    width: 20px;
+    height: 20px;
+    background-color: green;
+    border-radius: 50%;
+}
+
+.colorbox .color:nth-child(2) {
+    background-color: blue;
+}
+
+.colorbox .color:nth-child(3) {
+    background-color: red;
+}
+
+.banner {
+    width: 100%;
+    height: 60vh;
+    margin: 20vh auto;
+    background: url('https://websitedemos.net/brandstore-02/wp-content/uploads/sites/150/2019/12/banner-03.jpg');
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+
+}
+
+.banneroverlay {
+    position: absolute;
+    inset: 0 0 0 0;
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 100px 100px;
+
+}
+
+.bannerinfo {
+    width: 500px;
+    height: 100%;
+    color: #fff
+}
+
+.bannerinfo h2 {
+    font-size: 1vw;
+    margin-bottom: 2vh;
+}
+
+.bannerinfo h3 {
+    font-size: 1.7vw;
+    margin-bottom: 2vh;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-bottom: 10px;
+}
+
+.bannerinfo p {
+    font-size: 0.8vw;
+    margin-bottom: 2vh;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-bottom: 10px;
+}
+
+.btn button {
+    padding: 15px 30px;
+    background-color: #fff;
+    color: #000;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.8vw;
+    transition: 0.5s ease;
+}
+
+.btn button:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.page3other {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.productfeature {
+    width: 250px;
+    height: 300px;
+    /* background-color: #174058; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.productfeature img {
+    width: 75px;
+    height: 75px;
+    margin-bottom: 20px;
+}
+
+.productfeature h2 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+    font-size: 0.9vw;
+}
+
+footer {
+    padding: 60px 120px;
+}
+
+.footercontainer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footerpart1 h2 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 0.9vw;
+    margin-bottom: 1.5vh;
+}
+
+.footerpart1 li {
+    list-style: none;
+    font-size: 0.9vw;
+    margin-bottom: 0.5vh;
+    cursor: pointer;
+}
+
+.footerpart1 li img {
+    width: 100px;
+}
+
+/* detail page css start */
+
+.cartformcontainer{
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.2);
+    top: 0;
+    left: 0;
+    transform: translateX(100%);
+    display:none;
+    transition: all 0.1s linear;
+}
+
+.cartformcontainer.active{
+    transform: translateX(0);
+    display: inline-block;
+}
+
+.productdetail {
+    width: 100%;
+    background-color: #f5f7f9;
+    overflow: hidden;
+}
+
+.productdetail.active{
+    height: 100vh;
+}
+
+.productpage1 {
+    width: 100%;
+    height: 100vh;
+    padding: 20vh 20vw;
+    display: flex;
+    justify-content: space-around;
+}
+
+.productpage1left {
+
+    width: 500px;
+    height: 600px;
+
+
+}
+
+.productpage1left img {
+
+    width: 100%;
+    height: 100%;
+
+
+}
+
+.productpage1right {
+
+    width: 500px;
+    height: 600px;
+
+
+}
+
+.productpage1right h5 {
+    margin-top: 2vh;
+    font-weight: 100;
+    margin-bottom: 2vh;
+}
+
+.productpage1right h4 {
+    margin-top: 2vh;
+    font-weight: 500;
+    margin-bottom: 2vh;
+    font-size: 1.5vw;
+
+}
+
+.productpage1right h6 {
+    margin-top: 2vh;
+    font-weight: 500;
+    margin-bottom: 2vh;
+    font-size: 1.2vw;
+
+}
+
+.productpage1right p {
+    margin-top: 2vh;
+    font-weight: 100;
+    margin-bottom: 2vh;
+    font-size: 1vw;
+
+}
+
+#cartValue {
+    width: 45px;
+    height: 3.5vh;
+    margin-right: 2vw;
+    padding: 5px;
+    outline: none;
+}
+
+button {
+    padding: 0.85vh 9vh;
+    outline: none;
+    border: none;
+    background-color: #0075be;
+    color: #fff;
+    cursor: pointer;
+}
+
+hr {
+
+    margin-top: 2px;
+}
+
+
+
+.cartForm {
+    width: 25vw;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #fff
+}
+
+.cartheader {
+    display: flex;
+    height: 10vh;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid grey;
+}
+
+.cartheader h1 {
+    font-size: 0.9vw;
+}
+
+.cartinfo {
+    display: flex;
+    margin-top: 20px;
+    padding: 10px 25px;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid grey;
+}
+
+.cartinfoleft{
+    display: flex;
+    gap: 20px;
+}
+
+.cartinfoleft img {
+    width: 50px;
+    height: 50px;
+  
+}
+
+.cartinforight p{
+    width: fit-content;
+   
+
+}
+
+.totalAmount {
+    width: 100%;
+    position: absolute;
+    bottom: 150px;
+   
+
+}
+
+.cartclose{
+    width: 100px;
+   
+    margin-right: 0;
+    display: flex;
+   justify-content: flex-end;
+}
+
+.cartamount h1 {
+ 
+    font-size: 0.9vw;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight:lighter;
+    text-transform: capitalize;
+}
+
+.cartamount {
+    width: 100%;
+    display: flex;
+   justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid grey;
+    border-top: 1px solid grey;
+    padding: 10px;
+}
+
+.cartbtngroup {
+    position: absolute;
+    bottom: 50px;
+    padding: 10px;
+    display: flex;
+ width: 100%;
+    align-items: center;
+    justify-content: space-around;
+}
+
+#viewcart{
+    padding: 10px;
+    width: 200px; 
+}
+
+#checkout{
+    padding: 10px;
+    width: 200px; 
+}
+
+i{
+    cursor: pointer;
+}
+
+
+/* detail page css end */
+
+/* mens page css start */
+.mensItem{
+    width: 80%;
+    min-height: 90vh;
+    /* background-color: rgba(59, 231, 24, 0.247); */
+    margin: auto;
+    display: flex;
+    
+}
+
+
+.menleft{
+    width: 30%;
+    height: 100%;
+    padding: 90px 100px;
+
+}
+
+.menleft h5{
+    font-size: 1.2vw;
+}
+
+.search{
+    width: 100%;
+    background-color: #000;
+    margin-bottom: 20px;
+}
+
+ input{
+    width: 100%;
+    height: 4vh;
+    padding: 10px;
+
+}
+
+
+.slider-container {
+    position: relative;
+    width: 100%;
+    height: 30px; /* Space for the handles */
+    margin-top: 10px;
+    
+   
+}
+
+/* The horizontal line */
+.slider-track {
+    width: 100%;
+    height: 2px;
+    background-color: #000; /* Black line */
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+input[type="range"] {
+    -webkit-appearance: none; /* Default browser style hatao */
+    appearance: none;
+    width: 100%;
+    margin: 0; /* Margin zero karein */
+    padding: 0; /* Padding zero karein */
+    background: transparent;
+    position: absolute;
+    left: 0; 
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+/* Chrome, Safari, Edge ke liye Thumb fix */
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 15px;
+    width: 15px;
+    background-color: black;
+    border-radius: 50%;
+    cursor: pointer;
+    pointer-events: auto;
+    margin-top: 0; 
+}
+
+
+
+
+.menright{
+    width: 70%;
+    height: 100%;
+    padding: 90px 70px;
+    background-color: #ffff;
+}
+
+.menright h1{
+    font-size: 1.5vw;
+    margin-bottom: 2vh;
+
+}
+
+
+.menright p{
+   font-size: 0.9vw;
+    margin-bottom: 2vh;
+    
+}
+.menitem{
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+    margin-bottom: 2vh;
+}
+
+.firstproduct img{
+width: 250px;
+height: 200px;
+}
+
+.firstproduct h1{
+    font-size: 0.8vw;
+}
+
+.categories{
+    margin-top: 5vh;
+}
+
+.categories h5{
+    font-size: 1.2vw;
+    font-weight: 100;
+    margin-bottom: 2vh;
+}
+
+.list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5vh;
+}
+
+.bestproduct{
+    margin-top: 9vh;
+}
+
+.bestproduct h1{
+  font-size: 1vw;
+  margin-bottom: 2vh;
+}
+
+.itemlist{
+    margin-bottom: 2vh;
+    border-bottom: 1px solid lightgray;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.itemlist img{
+    width: 45px;
+    height: 45px;
+}
+
+/* mens page css end */

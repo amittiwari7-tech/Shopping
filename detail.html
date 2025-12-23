@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/elevatezoom/3.0.8/jquery.elevatezoom.min.js"></script>
+
+
+    <title>Product Detail Page</title>
+</head>
+
+<body>
+    <div class="productdetail">
+        <div class="nav">
+            <div class="logo">
+                <h3>E_Cart</h3>
+                <div class="navleft">
+                    <h6>Everything</h6>
+                    <h6>Men</h6>
+                    <h6>Woman</h6>
+                    <h6>Accessories</h6>
+                </div>
+            </div>
+            <div class="navright">
+                <h6>About</h6>
+                <h6>Contact us</h6>
+                <h6>$0.00</h6>
+                <h6 id="menucart"><i class="fa-solid fa-basket-shopping" id="cart"></i> <span id="cartitem">0</span>
+                </h6>
+                <h6><i class="fa-solid fa-user"></i></h6>
+            </div>
+        </div>
+        <div class="productpage1">
+            <div class="productpage1left">
+                <img src="" id="image" alt="">
+            </div>
+            <div class="productpage1right">
+                <h5 id="Category"></h5>
+                <h4 id="pname"></h4>
+                <h6 id="rate"> <span>+ Free Shipping</span></h6>
+                <p id="detail"></p>
+                <div class="number">
+                    <input type="number" name="" id="cartValue" value="1">
+                    <button id="addCart"> Add To Cart</button>
+                    <hr>
+                </div>
+            </div>
+        </div>
+
+        <!-- cart form start -->
+        <div class="cartformcontainer">
+            <div class="cartForm">
+                <div class="cartheader">
+                    <h1>Shopping Cart</h1>
+                    <span><i class="fa-solid fa-xmark" id="close"></i></span>
+                </div>
+                <div class="cartinfocont">
+                    <!-- add cart item here -->
+                </div>
+                <div class="totalAmount">
+                    <div class="cartamount">
+                        <h1>subtotal</h1>
+                        <h3 id="grossAmt">$130</h3>
+                    </div>
+                </div>
+                <div class="cartbtngroup">
+                    <button id="viewcart">VIEW CART</button>
+                    <button id="checkout">CHECK OUT</button>
+                </div>
+            </div>
+        </div>
+        <!-- cart form end -->
+    </div>
+    <script src="detail.js"></script>
+</html>
